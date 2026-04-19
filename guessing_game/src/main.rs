@@ -4,7 +4,7 @@ use std::io;
 use rand::Rng;
 
 fn main() {
-    println!("Guessthe number!");
+    println!("Guess the number!");
 
     let secret_number: u32 = rand::rng().random_range(1..=100);
 
@@ -29,7 +29,7 @@ fn main() {
             Ordering::Equal => {
                 println!("You win!");
                 break;
-            },
+            }
         }
     }
 }
